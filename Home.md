@@ -17,5 +17,5 @@ Welcome to the ARA_2 wiki!
     * Read
     * Update
     * Delete
-* [front] react directory refac (2 hour)
+* [front] [react directory refac (2 hour)](https://github.com/ara-official/ARA_2/wiki/%5Bfront-end%5D-directory-refac)
 * [scheduling] 모여서 다음주 작업 정하기
